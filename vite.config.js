@@ -1,9 +1,10 @@
+
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
     plugins: [react()],
-    // settings for the tests (npm test)
+    base: "/adoptNest/",
     test: {
         environment: "jsdom",
         globals: true,
